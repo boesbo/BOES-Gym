@@ -1,0 +1,601 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000029 /* RecoveryLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* RecoveryLiveActivity.swift */; };
+		00000000000000000000002A /* RecoveryActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000D /* RecoveryActivityAttributes.swift */; };
+		00000000000000000000002F /* BOESGymTimer.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* BOESGymTimer.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		000000000000000000000031 /* BOESGymApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* BOESGymApp.swift */; };
+		000000000000000000000032 /* ExerciseEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* ExerciseEditor.swift */; };
+		000000000000000000000033 /* RecoveryTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* RecoveryTimer.swift */; };
+		000000000000000000000034 /* TimerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* TimerScreen.swift */; };
+		000000000000000000000035 /* WorkoutMarkdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* WorkoutMarkdown.swift */; };
+		000000000000000000000036 /* WorkoutPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000009 /* WorkoutPreview.swift */; };
+		000000000000000000000037 /* WorkoutStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* WorkoutStore.swift */; };
+		000000000000000000000038 /* WorkoutViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* WorkoutViews.swift */; };
+		000000000000000000000039 /* RecoveryActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000D /* RecoveryActivityAttributes.swift */; };
+		00000000000000000000003B /* Markdown in Frameworks */ = {isa = PBXBuildFile; productRef = 00000000000000000000001B /* Markdown */; };
+		00000000000000000000003D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000F /* Assets.xcassets */; };
+		00000000000000000000003E /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000010 /* AppIcon.icon */; };
+		000000000000000000000043 /* BOESGymUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000E /* BOESGymUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		000000000000000000000040 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000028 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 00000000000000000000002E;
+			remoteInfo = BOESGymTimer;
+		};
+		000000000000000000000047 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000000000000000000028 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 000000000000000000000042;
+			remoteInfo = BOESGym;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		000000000000000000000030 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				00000000000000000000002F /* BOESGymTimer.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000001 /* BOESGym.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = BOESGym.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000002 /* BOESGymTimer.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = BOESGymTimer.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000003 /* BOESGymUITests.xctest */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = BOESGymUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000004 /* BOESGymApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BOESGymApp.swift; sourceTree = "<group>"; };
+		000000000000000000000005 /* ExerciseEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseEditor.swift; sourceTree = "<group>"; };
+		000000000000000000000006 /* RecoveryTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryTimer.swift; sourceTree = "<group>"; };
+		000000000000000000000007 /* TimerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerScreen.swift; sourceTree = "<group>"; };
+		000000000000000000000008 /* WorkoutMarkdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutMarkdown.swift; sourceTree = "<group>"; };
+		000000000000000000000009 /* WorkoutPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutPreview.swift; sourceTree = "<group>"; };
+		00000000000000000000000A /* WorkoutStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutStore.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* WorkoutViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutViews.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* RecoveryLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryLiveActivity.swift; sourceTree = "<group>"; };
+		00000000000000000000000D /* RecoveryActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecoveryActivityAttributes.swift; sourceTree = "<group>"; };
+		00000000000000000000000E /* BOESGymUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BOESGymUITests.swift; sourceTree = "<group>"; };
+		00000000000000000000000F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000010 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		000000000000000000000011 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "App-Info.plist"; sourceTree = "<group>"; };
+		000000000000000000000012 /* TimerActivity-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "TimerActivity-Info.plist"; sourceTree = "<group>"; };
+		000000000000000000000050 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		00000000000000000000002C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000003B /* Markdown in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000045 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000013 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000001 /* BOESGym.app */,
+				000000000000000000000002 /* BOESGymTimer.appex */,
+				000000000000000000000003 /* BOESGymUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000014 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000004 /* BOESGymApp.swift */,
+				000000000000000000000005 /* ExerciseEditor.swift */,
+				000000000000000000000006 /* RecoveryTimer.swift */,
+				000000000000000000000007 /* TimerScreen.swift */,
+				000000000000000000000008 /* WorkoutMarkdown.swift */,
+				000000000000000000000009 /* WorkoutPreview.swift */,
+				00000000000000000000000A /* WorkoutStore.swift */,
+				00000000000000000000000B /* WorkoutViews.swift */,
+				00000000000000000000000F /* Assets.xcassets */,
+				000000000000000000000010 /* AppIcon.icon */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		000000000000000000000015 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000D /* RecoveryActivityAttributes.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		000000000000000000000016 /* TimerActivity */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000C /* RecoveryLiveActivity.swift */,
+			);
+			path = TimerActivity;
+			sourceTree = "<group>";
+		};
+		000000000000000000000017 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000011 /* App-Info.plist */,
+				000000000000000000000012 /* TimerActivity-Info.plist */,
+				000000000000000000000050 /* Signing.xcconfig */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		000000000000000000000018 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				00000000000000000000000E /* BOESGymUITests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		000000000000000000000019 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000014 /* App */,
+				000000000000000000000015 /* Shared */,
+				000000000000000000000016 /* TimerActivity */,
+				000000000000000000000017 /* Configuration */,
+				000000000000000000000018 /* Tests */,
+				000000000000000000000013 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00000000000000000000002E /* BOESGymTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000024 /* Build configuration list for PBXNativeTarget "BOESGymTimer" */;
+			buildPhases = (
+				00000000000000000000002B /* Sources */,
+				00000000000000000000002C /* Frameworks */,
+				00000000000000000000002D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BOESGymTimer;
+			packageProductDependencies = (
+			);
+			productName = BOESGymTimer;
+			productReference = 000000000000000000000002 /* BOESGymTimer.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		000000000000000000000042 /* BOESGym */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000021 /* Build configuration list for PBXNativeTarget "BOESGym" */;
+			buildPhases = (
+				00000000000000000000003A /* Sources */,
+				00000000000000000000003C /* Frameworks */,
+				00000000000000000000003F /* Resources */,
+				000000000000000000000030 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000041 /* PBXTargetDependency */,
+			);
+			name = BOESGym;
+			packageProductDependencies = (
+				00000000000000000000001B /* Markdown */,
+			);
+			productName = BOESGym;
+			productReference = 000000000000000000000001 /* BOESGym.app */;
+			productType = "com.apple.product-type.application";
+		};
+		000000000000000000000049 /* BOESGymUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000027 /* Build configuration list for PBXNativeTarget "BOESGymUITests" */;
+			buildPhases = (
+				000000000000000000000044 /* Sources */,
+				000000000000000000000045 /* Frameworks */,
+				000000000000000000000046 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				000000000000000000000048 /* PBXTargetDependency */,
+			);
+			name = BOESGymUITests;
+			packageProductDependencies = (
+			);
+			productName = BOESGymUITests;
+			productReference = 000000000000000000000003 /* BOESGymUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000028 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					00000000000000000000002E = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					000000000000000000000042 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					000000000000000000000049 = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = 000000000000000000000042;
+					};
+				};
+			};
+			buildConfigurationList = 00000000000000000000001E /* Build configuration list for PBXProject "BOESGym" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = it;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				it,
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000019;
+			packageReferences = (
+				00000000000000000000001A /* XCRemoteSwiftPackageReference "swift-markdown" */,
+			);
+			productRefGroup = 000000000000000000000013 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000042 /* BOESGym */,
+				00000000000000000000002E /* BOESGymTimer */,
+				000000000000000000000049 /* BOESGymUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		00000000000000000000002D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00000000000000000000003D /* Assets.xcassets in Resources */,
+				00000000000000000000003E /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000046 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00000000000000000000002B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000029 /* RecoveryLiveActivity.swift in Sources */,
+				00000000000000000000002A /* RecoveryActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00000000000000000000003A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000031 /* BOESGymApp.swift in Sources */,
+				000000000000000000000032 /* ExerciseEditor.swift in Sources */,
+				000000000000000000000033 /* RecoveryTimer.swift in Sources */,
+				000000000000000000000034 /* TimerScreen.swift in Sources */,
+				000000000000000000000035 /* WorkoutMarkdown.swift in Sources */,
+				000000000000000000000036 /* WorkoutPreview.swift in Sources */,
+				000000000000000000000037 /* WorkoutStore.swift in Sources */,
+				000000000000000000000038 /* WorkoutViews.swift in Sources */,
+				000000000000000000000039 /* RecoveryActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		000000000000000000000044 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000043 /* BOESGymUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		000000000000000000000041 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 00000000000000000000002E /* BOESGymTimer */;
+			targetProxy = 000000000000000000000040 /* PBXContainerItemProxy */;
+		};
+		000000000000000000000048 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 000000000000000000000042 /* BOESGym */;
+			targetProxy = 000000000000000000000047 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000001C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000050 /* Signing.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		00000000000000000000001D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000050 /* Signing.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		00000000000000000000001F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.boes.gym;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+			};
+			name = Debug;
+		};
+		000000000000000000000020 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/App-Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.boes.gym;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+			};
+			name = Release;
+		};
+		000000000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/TimerActivity-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.boes.gym.timer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+			};
+			name = Debug;
+		};
+		000000000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Configuration/TimerActivity-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.boes.gym.timer;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+			};
+			name = Release;
+		};
+		000000000000000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.boes.gym.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TEST_TARGET_NAME = BOESGym;
+			};
+			name = Debug;
+		};
+		000000000000000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = it.boes.gym.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TEST_TARGET_NAME = BOESGym;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000001E /* Build configuration list for PBXProject "BOESGym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001C /* Debug */,
+				00000000000000000000001D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000021 /* Build configuration list for PBXNativeTarget "BOESGym" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000001F /* Debug */,
+				000000000000000000000020 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000024 /* Build configuration list for PBXNativeTarget "BOESGymTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000022 /* Debug */,
+				000000000000000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000027 /* Build configuration list for PBXNativeTarget "BOESGymUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000025 /* Debug */,
+				000000000000000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		00000000000000000000001A /* XCRemoteSwiftPackageReference "swift-markdown" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/swiftlang/swift-markdown.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00000000000000000000001B /* Markdown */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 00000000000000000000001A /* XCRemoteSwiftPackageReference "swift-markdown" */;
+			productName = Markdown;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 000000000000000000000028 /* Project object */;
+}

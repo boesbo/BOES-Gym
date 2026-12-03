@@ -1,0 +1,104 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.88235,0.94118,1.00000,1.00000",
+      "srgb:0.45098,0.61569,0.80000,1.00000"
+    ]
+  },
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "srgb:0.88235,0.94118,1.00000,1.00000",
+          "srgb:0.45098,0.61569,0.80000,1.00000"
+        ]
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "srgb:0.14902,0.23922,0.36471,1.00000",
+          "srgb:0.03529,0.07843,0.14118,1.00000"
+        ]
+      }
+    }
+  ],
+  "groups": [
+    {
+      "layers": [
+        {
+          "name": "Orli del disco",
+          "image-name": "Orli.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:0.60784,0.79608,1.00000,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.51765,0.72157,0.95294,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "lighting": "individual",
+      "specular": true
+    },
+    {
+      "layers": [
+        {
+          "name": "Disco con !B inciso",
+          "image-name": "Disco.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:0.22745,0.52157,0.79608,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.21961,0.48627,0.75294,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "lighting": "individual",
+      "specular": true
+    },
+    {
+      "layers": [
+        {
+          "name": "Fondo dell’incisione",
+          "image-name": "FondoIncisione.svg",
+          "glass": true,
+          "fill-specializations": [
+            {
+              "value": {
+                "solid": "srgb:0.08627,0.23922,0.43922,1.00000"
+              }
+            },
+            {
+              "appearance": "dark",
+              "value": {
+                "solid": "srgb:0.06667,0.17647,0.32941,1.00000"
+              }
+            }
+          ]
+        }
+      ],
+      "lighting": "individual",
+      "specular": false
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}

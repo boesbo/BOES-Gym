@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+xcuserdata/
+*.xcuserstate
+/Configuration/Signing.local.xcconfig
+*.ipa
+*.mobileprovision
+*.xcarchive/
+*.xcresult/
